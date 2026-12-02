@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "promptque-skills": {
+      "url": "https://xjnerbfhjuthhgfafggy.supabase.co/functions/v1/skills-mcp"
+    }
+  }
+}

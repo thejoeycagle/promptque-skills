@@ -1,0 +1,11 @@
+{
+  "name": "promptque-skills",
+  "version": "1.0.0",
+  "description": "Free PromptQue agent skills for business owners. First skill: lawsuit-settlement-defense — vet the plaintiff and their lawyer (serial-filer checks via CourtListener), find the claim's weak spots, estimate a settlement range and draft a settlement letter for the owner to review. Not legal advice.",
+  "author": { "name": "PromptQue" },
+  "homepage": "https://promptque.app/skills",
+  "repository": "https://github.com/thejoeycagle/promptque-skills",
+  "license": "MIT",
+  "keywords": ["legal", "lawsuit", "settlement", "small business", "serial plaintiff", "courtlistener", "skills"],
+  "logo": "assets/logo.png"
+}
